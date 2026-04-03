@@ -1,0 +1,6 @@
+[submodule "losulya"]
+	path = losulya
+	url = https://github.com/lapispeter/losulya.git
+[submodule "tuloraJava"]
+	path = tuloraJava
+	url = https://github.com/lapispeter/tuloraJava.git
